@@ -1,0 +1,10 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "repo": "https://github.com/mutaileelaqe-code/mutaile-pdf",
+    "releaseBase": "https://github.com/mutaileelaqe-code/mutaile-pdf/releases/download/",
+    "updatedAt": "2027-01-02",
+    "note": "Independent PDF mapping file. Key format: book id OR normalized 'title|author' OR normalized 'title'."
+  },
+  "books": {}
+}
